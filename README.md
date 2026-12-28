@@ -57,3 +57,8 @@ This project strengthened my understanding of:
 - Feature engineering for financial analytics  
 - Model deployment using Streamlit  
 - Turning predictive models into real-world applications  
+
+
+## Note
+
+The committed `label_encoders.pkl` was an empty 0-byte file and has been removed; re-run the notebook to regenerate the model artifacts before running `app.py`.
